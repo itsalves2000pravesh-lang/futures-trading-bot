@@ -1,4 +1,6 @@
-python-binance
 pandas
+numpy
+python-binance
 ta
 requests
+flask
